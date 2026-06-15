@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Credenciales — NUNCA commitear
+.env
+
+# Datos cacheados (pueden ser grandes; se re-descargan)
+data/cache/
+
+# Base de datos local (historial de runs)
+data/safaera.db
+data/safaera.db-wal
+data/safaera.db-shm
+
+# Notebooks / resultados
+*.ipynb_checkpoints/
+results/

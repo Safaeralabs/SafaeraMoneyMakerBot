@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#22d3ee"
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#e2e8f0"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+# Recarga el script al guardar (mismo proceso) en vez de exigir reinicio:
+# asi los bots en vivo y su estado sobreviven a los cambios de codigo.
+runOnSave = true
+fileWatcherType = "auto"
